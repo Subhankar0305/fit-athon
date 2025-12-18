@@ -1,0 +1,130 @@
+:root {
+  --primary: #00e5a8;
+  --dark: #0f172a;
+  --light: #f8fafc;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--light);
+  color: #111;
+  transition: 0.3s;
+}
+
+.dark {
+  background: var(--dark);
+  color: white;
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: radial-gradient(circle at top, #00e5a8, #020617);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-logo {
+  width: 120px;
+}
+
+.cta {
+  background: black;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 30px;
+  border: none;
+  margin-top: 20px;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+.stat {
+  background: rgba(255,255,255,0.1);
+  padding: 20px 30px;
+  border-radius: 16px;
+  font-weight: bold;
+}
+
+/* EVENTS */
+.events {
+  padding: 80px 10%;
+}
+
+.event-card {
+  background: linear-gradient(135deg, #f1f5f9, #ffffff);
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background: #00e5a8;
+  color: black;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.badge.red {
+  background: #ff4d4d;
+}
+
+/* BMI */
+.bmi-section {
+  padding: 80px;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+  text-align: center;
+}
+
+.bmi-box input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  margin: 5px;
+}
+
+/* COMMITTEE */
+.members {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 25px;
+}
+
+.member {
+  background: #f1f5f9;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+footer {
+  padding: 25px;
+  background: black;
+  color: white;
+  text-align: center;
+}
